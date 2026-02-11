@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Warm Hugs 🫂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="stage1" class="container">
+        <h1 class="snap-pulse" style="color: var(--promise-purple);">Happy Hug Day! 🫂</h1>
+        
+        <div id="promise-zone" class="promise-area">
+            <div id="hand-left" class="hand-icon">🙍🏾‍♂️</div>
+            <div id="hand-right" class="hand-icon">🙍🏻‍♀️</div>
+            <div class="promise-line"></div>
+        </div>
+
+        <div class="squeeze-indicator" style="color: var(--promise-purple);">Bring them in for a hug!</div>
+    </div>
+
+    <div id="stage2" class="container hidden">
+        <div class="letter-card">
+            <h2 style="color:var(--promise-dark); margin:0;">You are the most precious person I've ever held<span class="snap-pulse" style="display:inline-block;">🫂</span></h2>
+            <p style="font-size: 17px; color: var(--promise-dark);">I remember holding you for the first time I can't explain the feeling even If I try to... that was magic I can't understand… I love you.</p>
+
+            <div class="player-card">
+                <div class="player-top">
+                    <img src="cover.jpg" alt="Art" class="album-art">
+                    <div class="song-info">
+                        <span class="song-name">Kuraakaani</span>
+                        <span class="artist-name">Sajjan Raj Vaidya</span>
+                    </div>
+                    <button id="playBtn" class="play-btn">▶</button>
+                </div>
+
+                <div class="progress-container" id="progressContainer">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <div class="time-info">
+                    <span id="currentTime">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+
+                <div class="controls">
+                    <button id="lyricsToggleBtn" class="btn action-btn" onclick="toggleLyrics()">Show Lyrics</button>
+                    <button class="btn action-btn" onclick="window.open('https://youtu.be/OsyczbZc1Mg?si=aJs00fvU1OqTPzvV', '_blank')">Watch Video</button>
+                </div>
+
+                <div id="lyricsPanel" style="color: var(--promise-dark);">
+                    <strong>Lyrics:</strong><br><br>
+                    हेर्दाहेर्दै नसरेरै बगी गएँ म<br>
+                    तिम्रो सोचाइ, तिम्रो बोलाइको तरङ्गमा<br>
+                    बगाएर लग्यौ मलाई, म तैरिएर आइदिएँ<br>
+                    तिम्रो नजरमा बेरिँदै परेलीमा म अल्झिएँ<br><br>
+                    
+                    घाम ढल्की साँझ फेरि फर्की आएछ<br>
+                    मेरो मनचाहिँ तिमीसँगै उडी गएछ<br>
+                    
+                    <span style="color: #5D4037; font-weight: bold;">
+                        उडाएर लग्यौ मलाई, म सुल्किएरै आइदिएँ<br>
+                        तिम्रै लागि बनेँ कि, खै, म तिमीमै आई टुङ्गिएँ
+                    </span><br><br>
+                    
+                    थरीथरी छन् रङ्ग तिम्रा जगत नै रङ्गाउने<br>
+                    गगनसरिको मन तिम्रो नक्षत्र नै अटाउने<br>
+                    थरीथरी छन् रङ्ग तिम्रा जगत नै रङ्गाउने<br>
+                    गगनसरिको मन तिम्रो नक्षत्र नै अटाउने
+                </div>
+
+                <audio id="myAudio" src="mysong.mp3"></audio>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
